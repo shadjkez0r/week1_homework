@@ -1,6 +1,6 @@
 # 🛡️ Java Immutability & Defensive Copying Lab
 
-![Java](https://img.shields.io/badge/Java-17%2B-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Java](https://img.shields.io/badge/Java-25%2B-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Maven](https://img.shields.io/badge/Maven-3.8%2B-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
 ![Testing](https://img.shields.io/badge/Tests-JUnit%205%20%7C%20AssertJ-4EAA25?style=for-the-badge)
 ![Theme](https://img.shields.io/badge/Theme-Pok%C3%A9mon%20Domain-purple?style=for-the-badge)
@@ -51,7 +51,7 @@ src/test/java/org/megatron/
 ## 🚀 Требования и инструкция по запуску
 
 ### 📋 Требования (Requirements)
-- **Java Development Kit (JDK):** версия 17 или выше
+- **Java Development Kit (JDK):** 25 версия
 - **Сборщик проектов:** Apache Maven 3.8+
 - **Операционная система:** Windows / Linux / macOS
 
